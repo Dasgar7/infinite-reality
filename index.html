@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>INFINITE REALITY — Next-Generation 3D Driving Cinematic</title>
+  <meta name="description" content="An endless, ultra-cinematic 3D driving experience. Pure visual spectacle." />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div id="loading">
+    <div class="loader-inner">
+      <div class="spinner"></div>
+      <h1>INFINITE REALITY</h1>
+      <p>Generating the endless road…</p>
+      <div class="progress-bar"><div id="progress"></div></div>
+    </div>
+  </div>
+
+  <div id="hud">
+    <div class="title-block">
+      <span class="brand">INFINITE REALITY</span>
+      <span class="tag">CINEMATIC DRIVE</span>
+    </div>
+    <div class="info">
+      <span id="biome">Mountain Highway</span>
+      <span id="time">Golden Hour</span>
+    </div>
+  </div>
+
+  <canvas id="c"></canvas>
+
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://unpkg.com/three@0.170.0/build/three.module.js",
+      "three/addons/": "https://unpkg.com/three@0.170.0/examples/jsm/"
+    }
+  }
+  </script>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
